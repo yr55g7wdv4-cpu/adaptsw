@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" rx="28" fill="#fffaf0"/>
+  <rect x="18" y="18" width="564" height="764" rx="24" fill="none" stroke="#2563eb" stroke-width="8"/>
+  <text x="300" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="900" fill="#ef4444">CALM DOWN</text>
+  <text x="300" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#0f766e">CORNER</text>
+  <text x="300" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="900" fill="#0f2a4a">I CAN...</text>
+  <g transform="translate(300 310)">
+    <circle cx="0" cy="-44" r="42" fill="#d89b6a" stroke="#172033" stroke-width="4"/><path d="M-35-48q38-50 76 0q-22-20-76 0" fill="#6b4f2a"/><circle cx="-14" cy="-38" r="5"/><circle cx="14" cy="-38" r="5"/><path d="M-16-18q16 12 32 0" fill="none" stroke="#172033" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-48" y="2" width="96" height="96" rx="32" fill="#94a3b8" stroke="#172033" stroke-width="4"/>
+    <path d="M-75 48q75 55 150 0" fill="none" stroke="#172033" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#111827">
+    <text x="205" y="460">TAKE DEEP BREATHS</text><text x="205" y="505">COUNT TO 10</text><text x="205" y="550">THINK HAPPY THOUGHTS</text><text x="205" y="595">ASK FOR HELP</text><text x="205" y="640">TAKE A BREAK</text><text x="205" y="685">DRAW OR COLOR</text>
+  </g>
+  <text x="300" y="750" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="900" fill="#0f766e">I CAN STAY CALM!</text>
+</svg>

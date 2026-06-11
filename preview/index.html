@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AdaptSW Preview</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">AdaptSW</div>
+      <nav>
+        <a class="active" href="#dashboard">Dashboard</a>
+        <a href="#drafting">Drafting</a>
+        <a href="#soap">SOAP Note</a>
+        <a href="#documents">Saved Notes</a>
+      </nav>
+    </aside>
+    <main>
+      <section id="dashboard" class="hero">
+        <p class="eyebrow">Educational drafting workspace</p>
+        <h1>AdaptSW Dashboard</h1>
+        <p>Generate de-identified educational drafts, explore resources, and download toolkit materials.</p>
+      </section>
+      <section class="stats">
+        <article><span>Total Drafts Generated</span><strong>0</strong></article>
+        <article><span>Total Resources Viewed</span><strong>0</strong></article>
+        <article><span>Total Toolkit Downloads</span><strong>0</strong></article>
+      </section>
+      <section id="drafting" class="panel two">
+        <div>
+          <p class="eyebrow">De-identified context</p>
+          <h2>Start Draft</h2>
+          <input placeholder="Age" />
+          <input placeholder="Grade" />
+          <textarea placeholder="Concerns, strengths, needs, family challenges, and school concerns"></textarea>
+          <button>Start draft</button>
+        </div>
+        <pre>Do not enter names, dates of birth, IDs, addresses, phone numbers, or email addresses for students, clients, or families.</pre>
+      </section>
+      <section id="soap" class="panel two">
+        <div>
+          <p class="eyebrow">Documentation</p>
+          <h2>SOAP Note Generator</h2>
+          <input placeholder="Age" />
+          <input placeholder="Grade" />
+          <textarea placeholder="Subjective"></textarea>
+          <textarea placeholder="Objective"></textarea>
+          <textarea placeholder="Assessment"></textarea>
+          <textarea placeholder="Plan"></textarea>
+          <button>Generate SOAP Note</button>
+        </div>
+        <pre>Generated SOAP draft appears here for review, Word/PDF export, and saving.</pre>
+      </section>
+      <section id="documents" class="panel">
+        <p class="eyebrow">Saved work</p>
+        <h2>Saved SOAP Notes</h2>
+        <p>Saved notes are loaded from Supabase after sign-in.</p>
+      </section>
+    </main>
+  </body>
+</html>

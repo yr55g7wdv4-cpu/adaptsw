@@ -1,0 +1,4 @@
+import Link from "next/link";
+
+const links = [["Privacy Policy", "/privacy-policy"], ["Terms of Use", "/terms-of-use"], ["No PHI / No PII", "/no-phi-policy"], ["Crisis Disclaimer", "/crisis-disclaimer"], ["Professional Disclaimer", "/professional-disclaimer"], ["AI Use Disclaimer", "/ai-use-disclaimer"]] as const;
+export function AppFooter() { return <footer className="mt-10 border-t border-clinical-line py-6"><div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between"><div><p className="text-sm font-black text-navy-900">AdaptSW</p><p className="mt-1 text-xs text-clinical-ink/55">No Client Records. No EHR. No PHI Storage. No PII Collection.</p></div><nav className="flex flex-wrap gap-x-4 gap-y-2">{links.map(([label, href]) => <Link key={href} href={href} className="text-xs font-semibold text-clinical-ink/60 hover:text-purple-800">{label}</Link>)}</nav></div></footer>; }
